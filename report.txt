@@ -1,0 +1,11 @@
+PHP2Shell version report
+========================
+web-shop-01              PHP 8.5.12   SAFE
+blog-wordpress           PHP 8.5.12   SAFE
+intranet-portal          PHP 8.4.27   SAFE
+old-marketing            PHP 8.3.30   VULNERABLE (update to 8.3.36+)
+booking-api              PHP 8.2.35   SAFE
+legacy-crm               PHP 7.4.33   VULNERABLE (old version, no official fix)
+MY-MAC (this computer)   PHP 8.6.0    SAFE (newer than the fixed branches)
+------------------------
+2 of 7 servers need action.

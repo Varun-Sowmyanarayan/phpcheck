@@ -1,0 +1,8 @@
+[
+  {"name": "web-shop-01",     "php": "8.5.12"},
+  {"name": "blog-wordpress",  "php": "8.5.12"},
+  {"name": "intranet-portal", "php": "8.4.27"},
+  {"name": "old-marketing",   "php": "8.3.30"},
+  {"name": "booking-api",     "php": "8.2.35"},
+  {"name": "legacy-crm",      "php": "7.4.33"}
+]
